@@ -27,7 +27,7 @@ layout: default
         {% for entry in site.data.cv %}
           <a class="anchor" id="{{ entry.title }}"></a>
           <div class="card mt-3 p-3">
-            <h3 class="card-title font-weight-medium">{{ entry.title }}</h3>
+            <h2 class="card-title font-weight-medium">{{ entry.title }}</h2>
             <div>
               {% if entry.type == 'list' %}
                 {% include cv/list.liquid %}
@@ -120,7 +120,8 @@ layout: default
                       <li class="mb-3">
                         <i class="fa-solid fa-presentation text-success"></i>
                         <strong>{{ conference.name }}</strong> ({{ conference.date }})<br>
-                        <em>{{ conference.location }}</em> - {{ conference.role }}<br>
+                        <em>{{ conference.location }}</em> - {{ conference.role -}}
+                        <br>
                         <span class="text-muted">Topic: {{ conference.topic }}</span>
                       </li>
                     {% endfor %}

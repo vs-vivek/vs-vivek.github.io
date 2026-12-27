@@ -1,0 +1,442 @@
+/*******************************************************************************
+ * Tutoring page and the tutoring card on the home page
+ ******************************************************************************/
+
+:root {
+  --tut-accent: #202124;
+  --tut-on-accent: #ffffff;
+  --tut-soft: #f6f6f5;
+  --tut-line: #e2e2e0;
+  --tut-muted: #5f6063;
+}
+
+html[data-theme="dark"] {
+  --tut-accent: #f0f0ee;
+  --tut-on-accent: #18191a;
+  --tut-soft: #222324;
+  --tut-line: #38393b;
+  --tut-muted: #b4b5b8;
+}
+
+html {
+  scroll-padding-top: 5rem;
+}
+
+.tut-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 0.7rem 1.4rem;
+  border: 1px solid var(--tut-accent);
+  border-radius: 8px;
+  background: var(--tut-accent);
+  color: var(--tut-on-accent) !important;
+  font-weight: 500;
+  text-align: center;
+
+  &:hover {
+    text-decoration: none;
+    opacity: 0.85;
+  }
+}
+
+.tut-btn-quiet {
+  background: transparent;
+  color: var(--tut-accent) !important;
+}
+
+.tut-more {
+  color: var(--tut-accent);
+  font-weight: 500;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.tutoring {
+  a:focus-visible,
+  summary:focus-visible {
+    outline: 3px solid var(--tut-accent);
+    outline-offset: 3px;
+  }
+
+  section {
+    margin-bottom: 4rem;
+  }
+
+  h1 {
+    margin: 0 0 1rem;
+    font-size: clamp(2.1rem, 5.4vw, 3.1rem);
+    font-weight: 600;
+    line-height: 1.12;
+    text-wrap: balance;
+  }
+
+  h2 {
+    margin: 0 0 0.5rem;
+    font-size: 1.7rem;
+    font-weight: 600;
+    line-height: 1.25;
+  }
+
+  h3 {
+    margin: 0 0 0.4rem;
+    font-size: 1.12rem;
+    font-weight: 600;
+    line-height: 1.35;
+  }
+
+  p {
+    margin: 0;
+  }
+
+  .tut-intro {
+    max-width: 62ch;
+    margin-bottom: 1.5rem;
+    color: var(--tut-muted);
+  }
+
+  .tut-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+  }
+
+  // Opening
+  .tut-hero {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 280px;
+    gap: 2.5rem;
+    align-items: center;
+    margin-bottom: 3rem;
+    padding: 2rem 0 1rem;
+  }
+
+  .tut-eyebrow {
+    margin-bottom: 0.75rem;
+    color: var(--tut-muted);
+    font-weight: 500;
+  }
+
+  .tut-lead {
+    max-width: 54ch;
+    margin-bottom: 1.5rem;
+    font-size: 1.12rem;
+    line-height: 1.6;
+  }
+
+  .tut-facts {
+    margin: 1.5rem 0 0;
+    padding: 0;
+    color: var(--tut-muted);
+    font-size: 0.95rem;
+    list-style: none;
+
+    li + li {
+      margin-top: 0.25rem;
+    }
+  }
+
+  .tut-hero-photo {
+    figure {
+      margin: 0;
+    }
+
+    img {
+      display: block;
+      width: 100%;
+      aspect-ratio: 4 / 5;
+      border-radius: 12px;
+      object-fit: cover;
+      object-position: 50% 15%;
+    }
+  }
+
+  // Two equal paths
+  // Project help
+  .tut-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1rem;
+  }
+
+  .tut-card {
+    display: flex;
+    flex-direction: column;
+    padding: 1.25rem;
+    border: 1px solid var(--tut-line);
+    border-radius: 12px;
+
+    > i {
+      margin-bottom: 0.75rem;
+      color: var(--tut-accent);
+      font-size: 1.3rem;
+    }
+
+    p {
+      line-height: 1.55;
+    }
+  }
+
+  // Expandable lists
+  .tut-accordion details {
+    border-bottom: 1px solid var(--tut-line);
+
+    &:first-child {
+      border-top: 1px solid var(--tut-line);
+    }
+
+    summary {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding: 1rem 0;
+      font-weight: 500;
+      cursor: pointer;
+      list-style: none;
+
+      &::-webkit-details-marker {
+        display: none;
+      }
+
+      &::after {
+        flex: none;
+        color: var(--tut-accent);
+        font-size: 1.4rem;
+        line-height: 1;
+        content: "+";
+      }
+    }
+
+    &[open] summary::after {
+      content: "–";
+    }
+
+    ul,
+    p {
+      max-width: 68ch;
+      margin: 0;
+      padding-bottom: 1.25rem;
+      line-height: 1.6;
+    }
+
+    ul {
+      padding-left: 1.2rem;
+    }
+  }
+
+  // Student papers
+  .tut-pubs {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr));
+    gap: 1rem;
+  }
+
+  .tut-intro a {
+    color: var(--global-text-color);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+
+  .tut-pub {
+    display: flex;
+    flex-direction: column;
+    padding: 1.5rem;
+    border: 1px solid var(--tut-line);
+    border-radius: 12px;
+    color: var(--global-text-color);
+
+    &:hover {
+      border-color: var(--tut-accent);
+      text-decoration: none;
+    }
+
+    h3 {
+      margin-top: 0.35rem;
+      font-size: 1.25rem;
+    }
+
+    p {
+      margin-bottom: 0.9rem;
+      color: var(--tut-muted);
+    }
+
+    .tut-more {
+      margin-top: auto;
+    }
+  }
+
+  .tut-tag {
+    color: var(--tut-muted);
+    font-size: 0.875rem;
+    font-weight: 500;
+  }
+
+  // Quotes
+  .tut-quote {
+    margin: 0;
+
+    blockquote {
+      margin: 0 0 0.6rem;
+      padding: 0;
+      border: 0;
+      background: none;
+      font-size: 1rem;
+      line-height: 1.6;
+    }
+
+    figcaption {
+      color: var(--tut-muted);
+      font-size: 0.9rem;
+    }
+  }
+
+  .tut-quote-featured {
+    padding: 1.5rem;
+    border-radius: 12px;
+    background: var(--tut-soft);
+
+    blockquote {
+      font-size: 1.1rem;
+    }
+  }
+
+  .tut-quotes {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    margin-top: 1.25rem;
+  }
+
+  // Competitions
+  .tut-comps {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.75rem 2rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+
+    h3 a {
+      color: var(--global-text-color);
+      text-decoration: underline;
+      text-decoration-color: var(--tut-accent);
+      text-underline-offset: 4px;
+    }
+
+    p {
+      line-height: 1.55;
+    }
+  }
+
+  // Steps
+  .tut-steps {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    margin: 1.25rem 0 0;
+    padding: 0;
+    counter-reset: step;
+    list-style: none;
+
+    li {
+      counter-increment: step;
+
+      &::before {
+        display: block;
+        margin-bottom: 0.35rem;
+        color: var(--tut-accent);
+        font-size: 1.5rem;
+        font-weight: 500;
+        content: counter(step);
+      }
+    }
+  }
+
+  .tut-background {
+    max-width: 72ch;
+    margin: 1rem 0 0;
+    padding-left: 1.2rem;
+
+    li {
+      margin-bottom: 0.6rem;
+      line-height: 1.6;
+    }
+
+    a {
+      color: var(--tut-accent);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+  }
+
+  .tut-closing {
+    padding: 2.25rem;
+    border-radius: 12px;
+    background: var(--tut-soft);
+
+    p {
+      margin-bottom: 1.25rem;
+    }
+  }
+
+  @media (max-width: 767px) {
+    section {
+      margin-bottom: 3.25rem;
+    }
+
+    .tut-hero {
+      grid-template-columns: 1fr;
+      gap: 1.5rem;
+      padding-top: 0.5rem;
+    }
+
+    .tut-hero-photo {
+      order: -1;
+      width: 132px;
+
+      img {
+        aspect-ratio: 1;
+        object-position: 50% 12%;
+      }
+    }
+
+    .tut-quotes,
+    .tut-comps {
+      grid-template-columns: 1fr;
+    }
+
+    .tut-steps {
+      grid-template-columns: 1fr;
+    }
+
+    .tut-closing {
+      padding: 1.5rem;
+    }
+  }
+
+  @media (max-width: 420px) {
+    .tut-actions .tut-btn {
+      width: 100%;
+    }
+  }
+}
+
+// Card on the home page
+.tut-home-card {
+  overflow: hidden;
+  margin: 2rem 0;
+  padding: 1.5rem;
+  border-radius: 12px;
+  background: var(--tut-soft);
+
+  h2 {
+    margin: 0 0 0.4rem !important;
+    font-size: 1.35rem !important;
+  }
+
+  p {
+    margin-bottom: 1.1rem;
+  }
+}

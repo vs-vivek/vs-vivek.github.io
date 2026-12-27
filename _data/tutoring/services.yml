@@ -1,0 +1,25 @@
+# "Research and projects" cards. Icons are Font Awesome names.
+
+- title: Research papers
+  icon: fa-file-lines
+  text: A good first paper answers one narrow question. We find that question, read what is already known, run the analysis, then write and revise until it is ready to submit.
+
+- title: Science projects
+  icon: fa-flask
+  text: Most of a good experiment is decided before any data is collected. We work out what to measure, what to compare it with and how many trials are needed.
+
+- title: Websites
+  icon: fa-laptop-code
+  text: We start with who the site is for and what they need from it. The student then designs, builds and publishes it, and tracks whether people use it.
+
+- title: AI agents
+  icon: fa-robot
+  text: An AI agent is a language model that can use tools and take several steps by itself. Students build a small one, find where it fails and learn how to check its work.
+
+- title: Data analysis
+  icon: fa-chart-line
+  text: Students learn Python and statistics on a real dataset. The hard part is knowing what the data can and cannot show, so we spend the most time there.
+
+- title: Competitions
+  icon: fa-trophy
+  text: Judges ask why each choice was made. We plan around the rules and the scoring, then practice explaining the work out loud.

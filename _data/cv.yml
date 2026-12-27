@@ -1,106 +1,161 @@
+# CV content, last updated December 2026
+
+- title: Summary
+  type: text
+  contents: "Mechanical engineer and computational scientist working in life sciences consulting. Six years of experience building physics-based models, generative AI models and image-analysis pipelines for biological and engineering systems. Ph.D. research covered cancer cell migration, tumor solid stress, immune synapse mechanics and multimodal diffusion models for genomics."
+
+- title: Current Work
+  type: time_table
+  contents:
+    - title: Life Sciences Consulting
+      year: Present
+    - title: Mechanical Engineering Instructor (part-time)
+      institution: Online university
+      year: 2 years
+
 - title: Education
   type: time_table
   contents:
-    - title: Ph.D. Mechanical Engineering and Applied Mechanics
-      institution: University of Pennsylvania, GPA 3.8/4.0, Expected Graduation May 2026
-      year: 2021 - 2026
-    - title: M.S. Mechanical Engineering
-      institution: Indian Institute of Science (IISc), Bangalore, GPA 9/10
-      year: 2019 - 2021
-    - title: B.S. Mechanical Engineering
-      institution: Birla Institute of Technology and Science (BITS) – Pilani, GPA 9.4/10
-      year: 2015 - 2019
+    - title: "Ph.D., Mechanical Engineering & Applied Mechanics — GPA 3.8/4.0"
+      institution: "University of Pennsylvania, Philadelphia, PA"
+      year: "2021 – Aug. 2026"
+      description:
+        - "Dissertation defended: “Multiscale Mechanical Regulation of Tumor Progression Across Scales.” Advisor: Vivek B. Shenoy. Committee: Kyle Vining, Chris Madl."
+    - title: "M.S., Mechanical Engineering & Applied Mechanics — GPA 3.8/4.0"
+      institution: "University of Pennsylvania, Philadelphia, PA"
+      year: "2024"
+    - title: "M.Tech., Mechanical Engineering — GPA 9.0/10, Distinction"
+      institution: "Indian Institute of Science, Bangalore, India"
+      year: "2021"
+      description:
+        - "Thesis: “Surface Instabilities of Bio-Inspired Composites.” Advisor: Namrata Gundiah."
+    - title: "B.S., Mechanical Engineering — GPA 9.4/10, Distinction"
+      institution: "BITS Pilani, Hyderabad Campus, Hyderabad, India"
+      year: "2019"
 
-- title: Academic Interests
-  type: nested_list
-  contents:
-    - title: Mechanobiology and Materials.
-      items:
-        - Cancer cell migration and extracellular matrix mechanics.
-        - T-cell activation and immune synapse formation.
-        - Solid stress in cancer spheroids.
-    - title: Computational Biology.
-      items:
-        - Deep learning for 3D chromatin structure prediction.
-        - Multi-modal integration of spatial and single-cell genomics.
-        - Transcriptomics and epigenomics.
-
-- title: Experience
+- title: Research Experience
   type: time_table
   contents:
-    - title: PhD Student, Graduate Research Assistant
-      institution: University of Pennsylvania
-      year: 2021 - Present
+    - title: "Ph.D. Graduate Research Assistant (PI: Vivek B. Shenoy)"
+      institution: "University of Pennsylvania — Multiscale Mechanobiology & Biomaterials Lab, Philadelphia, PA"
+      year: "Aug. 2021 – Aug. 2026"
       description:
-        - Developed theoretical frameworks and computational models to investigate engineering and biological system interactions.
-        - Investigated cancer cell migration on viscoelastic substrates using Monte Carlo simulations.
-        - Formulated a mechano-electro-osmotic model for solid stress in cancer spheroids.
-        - Explored T-cell activation regulated by substrate stress relaxation.
-        - Developed AI-driven frameworks for 3D chromatin structure prediction.
-    - title: Graduate Research Assistant
-      institution: Indian Institute of Science (IISc), Bangalore
-      year: 2020 - 2021
+        - "Developed multimodal machine-learning frameworks (MMVAEpp-Bio, MMDiT-Bio) for joint and conditional generation of single-cell Hi-C contact maps, ATAC-seq accessibility, and RNA-seq expression, enabling one model to generate any missing modality without task-specific retraining."
+        - "Built an AI-assisted image-analysis pipeline using a CellSAM-based segmentation workflow to quantify cell morphology and spatial organization in 3D tumor spheroids and patient-derived tissue, connecting morphometry to a mechano-electro-osmotic tumor model."
+        - "Developed a stochastic glassy motor–clutch model of cancer cell migration on viscoelastic substrates, validated against time-lapse microscopy and cytoskeletal perturbation experiments (published in Nature Communications)."
+        - "Developed a two-clutch motor–clutch model of the immune synapse coupling TCR-pMHC and LFA-1-ICAM-1 bonds to actin dynamics, myosin contractility, and viscoelastic substrate mechanics."
+        - "Synthesized findings across projects into a multiscale framework for how mechanical cues regulate tumor progression across cell, tissue, immune, and genomic scales."
+    - title: "Graduate Research Assistant (PI: Namrata Gundiah)"
+      institution: "Indian Institute of Science — Biomechanics Lab, Bangalore, India"
+      year: "Jun. 2020 – May 2021"
       description:
-        - Investigated wrinkling instabilities in tissue bi-layers using bio-inspired composites.
-        - Developed analytical models in ABAQUS to predict surface instabilities in bi-layer biological structures.
-    - title: Medical Device Intern
-      institution: Asian Institute of Gastroenterology, Bangalore
-      year: 2019
+        - "Investigated wrinkling instabilities in tissue-like bilayer systems using custom-fabricated bio-inspired, fiber-reinforced PDMS composites."
+        - "Developed analytical and finite-element (ABAQUS) models to predict surface instabilities in film-substrate systems, validated against buckling experiments."
+        - "Developed a haptics-based platform for intravenous catheterization training simulating mechanical feedback during needle insertion."
+
+- title: Publications
+  type: list
+  contents:
+    - 'Beedle, A. E. M., Sharma, V., Oliver-De La Cruz, J., et al. Fibrillar adhesion dynamics govern the timescales of nuclear mechano-response via the vimentin cytoskeleton. <em>Nature Materials</em>, 2026. <a href="https://doi.org/10.1038/s41563-026-02590-x">doi:10.1038/s41563-026-02590-x</a>'
+    - 'Sharma, V., Adebowale, K., Gong, Z., Chaudhuri, O., Shenoy, V. B. Glassy adhesion dynamics govern transitions between sub-diffusive and super-diffusive cancer cell migration on viscoelastic substrates. <em>Nature Communications</em>, 2026. <a href="https://doi.org/10.1038/s41467-025-67709-1">doi:10.1038/s41467-025-67709-1</a>'
+    - 'Dehghany, M., Sharma, V., Annie-Mathew, A. S., Zakharov, A., Hu, T. C., de Freitas Nader, G. P., Shenoy, V. B. Metabolic starvation-induced cell swelling drives solid stress in tumors. <em>Nature Biomedical Engineering (bioRxiv preprint)</em>, 2026 (in review). Co-first author. Preprint: <a href="https://doi.org/10.64898/2026.02.05.704098">doi:10.64898/2026.02.05.704098</a>'
+    - "Sharma, V., Vinayak, V., Rojas, K., Tao, M., Shenoy, V. B. ChromoVerse: Multimodal generative modeling of genome structure, chromatin accessibility, and transcriptional activity. <em>Manuscript</em>, 2026 (in preparation)."
+    - "Sharma, V., Bagchi, A., Guo, Z., Shenoy, V. B. Viscoelasticity tunes immune synapse mechanics and activation modulated by the interplay of TCR and integrin bonds. <em>Manuscript</em>, 2026 (in preparation)."
+
+- title: Talks and Conference Abstracts
+  type: list
+  contents:
+    - 'Dehghany, M., Sharma, V., Zakharov, A., Carasala, A. S., Nader, G., Shenoy, V. B. Metabolic starvation-driven cell swelling generates solid stress in tumors. Biophysical Society Meeting 2026. <em>Biophysical Journal</em> 125(4), 416a. <a href="https://doi.org/10.1016/j.bpj.2025.11.2542">doi:10.1016/j.bpj.2025.11.2542</a>'
+    - 'Sharma, V., Adebowale, O., Gong, Z., Chaudhuri, O., Shenoy, V. B. Substrate stress relaxation mediates the transition between sub-diffusive and super-diffusive migration. Biophysical Society Meeting, Philadelphia, PA, Feb. 2024. <em>Biophysical Journal</em> 123(3), 406a. <a href="https://doi.org/10.1016/j.bpj.2023.11.2488">doi:10.1016/j.bpj.2023.11.2488</a>. Also presented at the Biomedical Engineering Society Meeting, Seattle, WA, Oct. 2023.'
+    - "Gong, Z., van den Dries, K., Migueles-Ramírez, R. A., Wiseman, P. W., Cambi, A., Sharma, V., Shenoy, V. B. Chemo-mechanical diffusion waves explain collective dynamics of immune cell podosomes. Annual Mechanobiology Symposium, Philadelphia, PA, Apr. 2023."
+    - "Sharma, V., Gong, Z., Adebowale, O., Chaudhuri, O., Shenoy, V. Modelling cell trapping phenomenon and sub-diffusive cell migration on slow relaxing substrates. American Physical Society March Meeting, Las Vegas, NV, Mar. 2023, abstract F11.009."
+
+- title: Applied Experience
+  type: time_table
+  contents:
+    - title: "Team Member — Transcriptomics Case Study on COVID-19"
+      institution: "University of Pennsylvania, Philadelphia, PA"
+      year: "Jan. 2025 – May 2025"
       description:
-        - Designed a novel, low-cost medical device for endoscopy instruments.
-        - Developed a prototype using SolidWorks and integrated sensors for positional data analysis.
+        - "Analyzed RNA-seq datasets from SARS-CoV-2 infected lung cells to study ECM remodeling, cytoskeletal regulation, and disease-relevant mechanobiological pathways."
+        - "Performed differential gene expression, pathway enrichment, QC, and visualization in R using DESeq2 and ggplot2."
+    - title: "Pro-bono Healthcare Consultant"
+      institution: "Penn Biotech Group, Philadelphia, PA"
+      year: "Sep. 2023 – Jan. 2024"
+      description:
+        - "Collaborated with a team of 8 to evaluate pricing, competitive landscape, and launch timeline for a gene-editing biotech startup."
+        - "Synthesized research into client-facing recommendations on product concept refinement and market-entry strategy."
+    - title: "Medical Device Intern"
+      institution: "Asian Institute of Gastroenterology, Hyderabad, India"
+      year: "May 2018 – Jan. 2019"
+      description:
+        - "Designed a low-cost device prototype for endoscopy-guided pancreatic pseudo-cyst volume estimation."
+        - "Built and iterated SolidWorks prototypes and an analysis workflow combining sensor data with endoscopy image analysis."
+    - title: "Aeronautics Intern"
+      institution: "Hindustan Aeronautics Limited, Bangalore, India"
+      year: "May 2017 – Aug. 2017"
+      description:
+        - "Investigated oxidation and crack initiation in single-crystal turbine blades of the Turbomeca TM333-2B2 engine."
+        - "Analyzed thermomechanical fatigue and material degradation, and developed recommendations for blade durability."
+
+- title: Teaching
+  type: time_table
+  contents:
+    - title: "Introduction to Mechanics"
+      institution: "Teaching Assistant, University of Pennsylvania"
+      year: "Aug. 2023 – Dec. 2023"
+    - title: "Principles & Techniques of Applied Mathematics"
+      institution: "Teaching Assistant, University of Pennsylvania"
+      year: "Jan. 2023 – May 2023"
+    - title: "Introduction to Mechanics"
+      institution: "Teaching Assistant, University of Pennsylvania"
+      year: "Aug. 2022 – Dec. 2022"
+
+- title: Leadership
+  type: time_table
+  contents:
+    - title: "Vice President"
+      institution: "Mechanical Engineering Graduate Association, University of Pennsylvania"
+      year: "Oct. 2022 – Nov. 2023"
+      description:
+        - "Represented the ME graduate body in discussions on qualifying-exam procedures and student support."
+        - "Organized 13 community and professional-development events involving 100+ graduate students, faculty, and staff."
 
 - title: Skills
   type: list
   contents:
-    - <u>Modeling and Analysis:</u> COMSOL, Monte Carlo, molecular dynamics, Blender, SolidWorks, AutoCAD, Creo, Ansys, ABAQUS.
-    - <u>Programming:</u> Python, MATLAB, C++, C, R, SQL, Arduino IDE, Maple.
-    - <u>Miscellaneous:</u> Git, Visual Studio, Microsoft Office Suite, GraphPad Prism, Inkscape, Image J.
-
-- title: Talks and Poster Presentations
-  type: list
-  contents:
-    - <b>Biophysical Society (BPS) Meeting, February 2024</b> - Substrate stress relaxation governs the transition from sub-diffusive to super-diffusive migration.
-    - <b>Biomedical Engineering Society (BMES), October 2023</b> - Substrate stress relaxation governs the transition from sub-diffusive to super-diffusive migration.
-    - <b>American Physical Society, March 2023</b> - Cell migration on viscoelastic substrates.
-
-- title: Teaching Experience
-  type: time_table
-  contents:
-    - year: 2023
-      items:
-        - Introduction to Mechanics - University of Pennsylvania.
-    - year: 2022
-      items:
-        - Principles and Techniques of Applied Mathematics - University of Pennsylvania.
-
-- title: Volunteer Service
-  type: list
-  contents:
-    - Reviewer for Biophysical Society Annual Meeting - 2024.
-    - Reviewer for Biomedical Engineering Society (BMES) - 2023.
-    - Served as a peer mentor for graduate students at University of Pennsylvania - 2022.
+    - "<strong>AI / Machine Learning:</strong> Diffusion models, multimodal generative models, multimodal VAEs, stochastic interpolants, classifier-free guidance, transformer architectures, autoencoders, image segmentation, CellSAM / SAM-based workflows, PyTorch, TensorFlow."
+    - "<strong>Scientific Data Analysis:</strong> Python, MATLAB, R, SQL, statistical analysis, data cleaning, data visualization, DESeq2, ggplot2, GraphPad Prism, SimpleITK, ImageJ, high-throughput experimental data processing."
+    - "<strong>Lab–Digital Integration:</strong> Automated image analysis, 3D tracking, microscopy-to-morphometry pipelines, sensor-data integration, endoscopy image analysis, digital image correlation, reproducible computational pipelines."
+    - "<strong>Computational Modeling:</strong> Physics-based modeling, finite element analysis, Monte Carlo simulation, COMSOL, ABAQUS, ANSYS, molecular dynamics, multiscale mechanics, biomechanics, biomaterials."
+    - "<strong>Experimental Systems:</strong> Confocal microscopy, high-speed imaging, traction force microscopy, cytoskeletal imaging, RNA-seq workflows, mechanical testing, Instron/MTS, DMA, 3D printing, rapid prototyping."
+    - "<strong>Engineering Tools:</strong> SolidWorks, AutoCAD, Creo, Blender, Inkscape, Arduino IDE, Visual Studio, Git, SLURM, Microsoft Office Suite."
 
 - title: Honors and Awards
-  type: time_table
+  type: list
   contents:
-    - year: 2024
-      items:
-        - Outstanding Teaching Assistant (University of Pennsylvania).
-    - year: 2021
-      items:
-        - Graduated with distinction (Indian Institute of Science).
-    - year: 2019
-      items:
-        - All India Rank – 387/170,000 (Graduate Aptitude Test in Engineering – GATE).
-        - Graduated with distinction (Birla Institute of Technology and Science).
+    - "Outstanding Teaching Assistant, University of Pennsylvania — Jun. 2024"
+    - "Graduated with Distinction, Indian Institute of Science — Aug. 2021"
+    - "All India Rank 387 / 170,000, GATE — May 2019"
+    - "Graduated with Distinction, BITS Pilani — May 2019"
+    - "Merit Scholarship, BITS Pilani — 2015–2019"
+
+- title: Certifications
+  type: list
+  contents:
+    - "Deep Learning with PyTorch, DataCamp — 2025"
+    - "Certificate of Advanced Scientific Computing, PICS — 2024"
+    - "Supervised Machine Learning, Coursera — 2023"
+    - "CETLI Teaching Certificate, University of Pennsylvania — 2023"
+
+- title: Service
+  type: list
+  contents:
+    - "Reviewer, Biophysical Society Annual Meeting — 2024"
+    - "Reviewer, Biomedical Engineering Society (BMES) — 2023"
+    - "Peer mentor for graduate students, University of Pennsylvania — 2022"
 
 - title: Languages
   type: list
   contents:
-    - English (Fluent), Hindi (Fluent).
-
-- title: Other Interests
-  type: list
-  contents:
-    - <u>Hobbies:</u> Reading, mentoring, traveling, staying active, and training for triathlons.
+    - English and Hindi (fluent)

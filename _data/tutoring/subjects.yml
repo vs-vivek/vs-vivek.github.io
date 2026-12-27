@@ -1,0 +1,30 @@
+# Math and physics tutoring, shown as expandable lists.
+
+- title: Test preparation
+  items:
+    - SAT, ACT and PSAT math; ACT science
+    - AP Calculus AB and BC, AP Statistics, AP Physics
+    - IB Mathematics and IB Physics
+    - GRE Quantitative
+
+- title: Mathematics
+  items:
+    - Pre-Algebra, Algebra I and II, Geometry, Trigonometry
+    - Pre-Calculus, Calculus, introductory Multivariable Calculus
+    - Statistics and Probability, introductory Discrete Mathematics
+    - Introductory competition math (AMC, AIME, Olympiad)
+
+- title: Physics
+  items:
+    - Mechanics, from kinematics to rotational motion
+    - Waves, sound and light
+    - Electricity and magnetism, circuits
+    - Thermodynamics
+    - High school and introductory college physics
+
+- title: College engineering
+  items:
+    - Statics, solid mechanics, continuum mechanics and fluid dynamics
+    - Biomechanics and mechanobiology
+    - Prototyping and additive manufacturing
+    - Python and scientific computing

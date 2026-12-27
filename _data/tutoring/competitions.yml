@@ -1,0 +1,43 @@
+# National competitions for US high schoolers.
+# Leave deadlines out: they change every year and vary by state.
+# Details were checked in December 2026.
+
+- name: FBLA Website Design
+  for: Website projects
+  text: Future Business Leaders of America members design a website for a set topic and present it to judges. The 2026–27 topic is a community resource website.
+  url: https://www.fbla.org/high-school/competitive-events/
+
+- name: FBLA Community Service Project
+  for: Service projects
+  text: Chapter members report on and present one project that served their community, including its impact.
+  url: https://www.fbla.org/high-school/competitive-events/
+
+- name: TSA Webmaster
+  for: Website projects
+  text: Technology Student Association members design, build and launch a website that answers the year’s challenge.
+  url: https://tsaweb.org/competitions
+
+- name: Congressional App Challenge
+  for: Coding projects
+  text: Students build an original app, alone or in a team of up to four, and enter through a participating congressional district.
+  url: https://www.congressionalappchallenge.us/
+
+- name: Regeneron ISEF
+  for: Science research
+  text: The international science and engineering fair for grades 9–12. Students qualify through an affiliated local or regional fair.
+  url: https://www.societyforscience.org/isef/
+
+- name: Regeneron Science Talent Search
+  for: Science research
+  text: A national research competition for high school seniors, based on an original research project.
+  url: https://www.societyforscience.org/regeneron-sts/
+
+- name: Junior Science and Humanities Symposium
+  for: Science research
+  text: High school students present original STEM research at a regional symposium, with a national event to follow.
+  url: https://www.jshs.org/
+
+- name: MIT THINK Scholars
+  for: Project ideas
+  text: Students propose a science or engineering project. Finalists receive funding and mentorship to build it.
+  url: https://think.mit.edu/

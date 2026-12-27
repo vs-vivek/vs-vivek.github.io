@@ -1,0 +1,13 @@
+---
+layout: page
+---
+<dl class="project-overview">
+  {% for row in page.overview %}
+    <div>
+      <dt>{{ row[0] }}</dt>
+      <dd>{{ row[1] }}</dd>
+    </div>
+  {% endfor %}
+</dl>
+
+{{ content }}

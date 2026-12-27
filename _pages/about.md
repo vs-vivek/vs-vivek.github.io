@@ -2,62 +2,52 @@
 layout: about
 title: About
 permalink: /
-subtitle: PhD Graduate Student in Mechanobiology @ <a href='https://shenoy.seas.upenn.edu/'>Shenoy Lab, University of Pennsylvania</a>. 
+subtitle: Ph.D. in Mechanical Engineering and Applied Mechanics, University of Pennsylvania
 
 profile:
   align: right
   image: prof_pic2.jpg
   image_circular: false # crops the image to make it circular
-  more_info: >
-    <p>Laboratory for Research on the Structure of Matter</p>
-    <p>3231 Walnut Street</p>
-    <p>Philadelphia, PA 19104</p>
 
 selected_papers: false # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
 
 announcements:
   enabled: false # includes a list of news items
-  scrollable: true # adds a vertical scroll bar if there are more than 3 news items
-  limit: 5 # leave blank to include all the news in the `_news` folder
 
 latest_posts:
   enabled: false
-  scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
-  limit: 3 # leave blank to include all the blog posts
 ---
 
-👋 Hi there, I'm Vivek Sharma!
+I'm a mechanical engineer and computational scientist in Philadelphia. I work in life sciences consulting, and I tutor and mentor students.
 
-I'm a Ph.D. student in Mechanical Engineering and Applied Mechanics at the University of Pennsylvania, working at the intersection of theoretical mechanobiology, biomechanics, and materials science. My research focuses on developing multi-scale models to understand biological processes, particularly in cell migration, immune response, and mechano-sensing.
+I finished my Ph.D. at the University of Pennsylvania in 2026, in the [Shenoy Lab](https://shenoy.seas.upenn.edu/), studying how cells sense and respond to force. I have also worked on AI for genomics, medical devices, composite materials and helicopter engine blades. The subjects differ, but the method carries over: work out which few things matter, model them, and test the model against data.
 
-🔬 **Research Interests:**
-- **Mechanobiology & Biophysics** – Understanding how mechanical forces influence biological systems.
-- **Computational Modeling** – Monte Carlo methods, molecular dynamics, and continuum mechanics.
-- **Biomedical Applications** – Theoretical models for cancer metastasis, immune synapse formation, and medical device design.
-- **AI & Machine Learning in Biology** – Developing deep learning models for cell segmentation, biophysical simulations, and pattern recognition in microscopy and sequencing data. Exploring physics-informed neural networks (PINNs) to enhance predictive modeling of cellular dynamics and ECM interactions. Using machine learning to analyze single-cell behavior, tumor microenvironments, and mechanotransduction pathways for improved biomedical insights.
+I have extensive experience tutoring and mentoring students, including on platforms such as Superprof and Curious Cardinals. I have also taught mechanical engineering part-time at an online university for two years, and received the Outstanding Teaching Assistant Award at Penn.
 
-📚 **Current Projects:**
-- **Glassy Adhesion Dynamics in Cell Migration** - Cells don’t just crawl—they navigate complex, ever-changing environments. This study explores how cancer cells migrate on viscoelastic substrates, where time-dependent stress relaxation alters their movement. This work bridges cell mechanics and metastasis, offering new insights into cancer progression.
-- **Mechano-Electro-Osmotic Model of Tumor Spheroids** - How do tumors generate internal stress and shape their cellular architecture? This work develops a mechano-electro-osmotic model to uncover the mechanisms driving solid stress and morphology changes in tumor spheroids.
-- **Cell segmentation** -  I have explored 2D and 3D cell segmentation methods for single-cell analysis of tumor spheroids microscopy datasets, optimizing models for diverse imaging conditions.
+<div class="tut-home-card">
+  <h2>Tutoring and mentoring</h2>
+  <p>Math and physics, research papers, science projects, websites and AI, taught online.</p>
+  <a class="tut-btn" href="{{ '/tutoring/' | relative_url }}">Tutoring details</a>
+</div>
 
-🛠️ **Technical Skills:**
-- **Modeling & Simulation** – COMSOL, ABAQUS, ANSYS, SolidWorks, AutoCAD
-- **Programming & Data Science** – MATLAB, Python, C++, R, SQL, ML/AI for bio-image analysis
-- **Experimental Methods** – Biomechanical testing, traction force microscopy, cell tracking
+## Research
 
-🌱 **Outside of Work & Hobbies:**
-Outside of work, I enjoy reading, mentoring, travelling, being outdoors, staying active, trying new sports, and training for my lifelong dream of completing an Ironman triathlon.
+I build physics-based and machine-learning models of biological systems.
 
-📚 **Passion for Teaching:**
-I’m passionate about education and mentorship. I find great joy in teaching complex concepts in accessible ways, and I regularly engage in opportunities to inspire the next generation of engineers. I strive to create an interactive, student-centered learning environment where students feel empowered to explore and learn. Check out my teaching page for more on this. 
+- **Cancer cell migration:** why cells move differently on materials that relax over time. Published in [Nature Communications](https://doi.org/10.1038/s41467-025-67709-1).
+- **Nuclear mechanics:** how a cell's attachments set how long its nucleus responds to force. Published in [Nature Materials](https://doi.org/10.1038/s41563-026-02590-x).
+- **Tumor mechanics:** how swelling cells build up pressure inside tumors.
+- **Immune cells:** how T cells use force to recognize their targets.
+- **Genome regulation:** generative AI models that connect DNA folding, accessibility and gene expression.
 
----
+More detail is on the [Projects]({{ '/projects/' | relative_url }}) page. Publications are listed in my [CV]({{ '/cv/' | relative_url }}).
 
+## In the news
 
-<!--
-Put your address / P.O. box / other info right below your picture. You can also disable any of these elements by editing `profile` property of the YAML header of your `_pages/about.md`. Edit `_bibliography/papers.bib` and Jekyll will render your [publications page](/al-folio/publications/) automatically.
+- [Vivek Sharma defends dissertation on the multiscale mechanical regulation of tumor progression](https://www.me.upenn.edu/vivek-sharma-defends-dissertation-on-the-multiscale-mechanical-regulation-of-tumor-progression/), Penn Mechanical Engineering and Applied Mechanics, July 2026
+- [Vivek Sharma awarded Fall 2023 Outstanding TA](https://blog.me.upenn.edu/vivek-sharma-awarded-fall-2023-outstanding-ta/), Penn Mechanical Engineering and Applied Mechanics
 
-Link to your social media connections, too. This theme is set up to use [Font Awesome icons](https://fontawesome.com/) and [Academicons](https://jpswalsh.github.io/academicons/), like the ones below. Add your Facebook, Twitter, LinkedIn, Google Scholar, or just disable all of them.
--->
+## Outside work
+
+I read, travel and spend time outdoors. I'm training to finish an Ironman triathlon.

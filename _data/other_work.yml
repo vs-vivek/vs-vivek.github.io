@@ -1,0 +1,31 @@
+# Shorter projects listed under the research on the Projects page.
+
+- title: Gene-editing startup strategy
+  field: Biotech consulting
+  where: Penn Biotech Group, 2023–2024
+  text: Worked in a team of eight to assess pricing, competitors and launch timing for a gene-editing company, and turned the research into recommendations for the client.
+
+- title: How COVID-19 changes lung cells
+  field: Genomics and data analysis
+  where: University of Pennsylvania, 2025
+  text: Analyzed RNA sequencing data from infected lung cells in R to find changes in genes that control cell structure and the surrounding tissue.
+
+- title: Training tool for placing IVs
+  field: Medical training
+  where: Indian Institute of Science, 2020–2021
+  text: Developed a touch-feedback platform that simulates how a needle feels during insertion.
+
+- title: Wrinkling in tissue-like materials
+  field: Materials and mechanics
+  where: Indian Institute of Science, 2020–2021
+  text: Made fiber-reinforced composites inspired by tissue, then built analytical and finite-element models to predict when their surfaces wrinkle, checked against experiments.
+
+- title: Low-cost endoscopy device
+  field: Medical devices
+  where: Asian Institute of Gastroenterology, 2018–2019
+  text: Designed and prototyped a device that combines sensor data with endoscopy images to estimate the volume of pancreatic pseudocysts.
+
+- title: Cracks in helicopter engine blades
+  field: Aerospace
+  where: Hindustan Aeronautics Limited, 2017
+  text: Investigated oxidation, heat fatigue and early cracks in single-crystal turbine blades, and recommended ways to make them last longer.

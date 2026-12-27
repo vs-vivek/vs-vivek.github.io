@@ -1,0 +1,199 @@
+---
+layout: default
+---
+{% comment %} All text on this page lives in _data/tutoring/. {% endcomment %}
+{% assign t = site.data.tutoring %}
+{% capture mailto %}mailto:{{ site.data.socials.email | encode_email }}{% endcapture %}
+
+<div class="tutoring">
+  <section class="tut-hero">
+    <div class="tut-hero-text">
+      <p class="tut-eyebrow">Vivek Sharma, Ph.D.</p>
+      <h1>Tutoring and research mentoring</h1>
+      <p class="tut-lead">
+        I teach math and physics, and I mentor students on research papers, science projects, websites and AI. Sessions are one-on-one, for high
+        school and college students.
+      </p>
+      <div class="tut-actions">
+        <a class="tut-btn" href="{{ t.contact.booking_url }}">{{ t.contact.booking_label }}</a>
+        <a class="tut-btn tut-btn-quiet" href="{{ mailto }}">Email me</a>
+      </div>
+      <ul class="tut-facts">
+        <li>Ph.D. in Mechanical Engineering, University of Pennsylvania</li>
+        <li>Extensive tutoring experience, including on Superprof and Curious Cardinals</li>
+        <li>Two years teaching mechanical engineering at an online university</li>
+        <li>Outstanding Teaching Assistant Award, Penn</li>
+        <li>All sessions are online</li>
+      </ul>
+    </div>
+    <div class="tut-hero-photo">
+      {% include figure.liquid loading="eager" path="assets/img/prof_pic2.jpg" sizes="(min-width: 768px) 280px, 160px" alt="Vivek Sharma" %}
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Research and projects</h2>
+    <p class="tut-intro">The student does the work. I help them pick a problem of the right size, learn the methods and see what needs fixing.</p>
+    <div class="tut-grid">
+      {% for s in t.services %}
+        <div class="tut-card">
+          <i class="fa-solid {{ s.icon }}" aria-hidden="true"></i>
+          <h3>{{ s.title }}</h3>
+          <p>{{ s.text }}</p>
+        </div>
+      {% endfor %}
+    </div>
+  </section>
+
+  <section id="subjects">
+    <h2>Math and physics</h2>
+    <p class="tut-intro">
+      Trouble in calculus is often trouble with algebra, and many physics mistakes happen in the setup, before any calculation. I find where the
+      reasoning goes wrong first, and we practice from there.
+    </p>
+    <div class="tut-accordion">
+      {% for s in t.subjects %}
+        <details
+          {% if forloop.first %}
+            open
+          {% endif %}
+        >
+          <summary>{{ s.title }}</summary>
+          <ul>
+            {% for item in s.items %}
+              <li>{{ item }}</li>
+            {% endfor %}
+          </ul>
+        </details>
+      {% endfor %}
+    </div>
+  </section>
+
+  <section id="publications">
+    <h2>Student publications</h2>
+    <p class="tut-intro">
+      Students I have mentored have published their own research in peer-reviewed student journals such as the
+      {% for j in t.journals -%}
+        <a href="{{ j.url }}">{{ j.name }}</a>
+        {%- unless forloop.last %} and {% endunless -%}
+      {%- endfor -%}
+      .
+    </p>
+    <div class="tut-pubs">
+      {% for p in t.publications %}
+        <a class="tut-pub" href="{{ p.url }}">
+          <span class="tut-tag">{{ p.topic }}</span>
+          <h3>{{ p.title }}</h3>
+          <p>
+            {{ p.student }} · <em>{{ p.journal }}</em> · {{ p.date }}
+          </p>
+          <span class="tut-more">Read the paper</span>
+        </a>
+      {% endfor %}
+      {% for q in t.testimonials %}
+        {% if q.featured %}
+          <figure class="tut-quote tut-quote-featured">
+            <blockquote>“{{ q.quote }}”</blockquote>
+            <figcaption>{{ q.from }}</figcaption>
+          </figure>
+        {% endif %}
+      {% endfor %}
+    </div>
+  </section>
+
+  <section id="testimonials">
+    <h2>What students say</h2>
+    <div class="tut-quotes">
+      {% for q in t.testimonials %}
+        {% unless q.featured %}
+          <figure class="tut-quote">
+            <blockquote>“{{ q.quote }}”</blockquote>
+            {% if q.from %}
+              <figcaption>{{ q.from }}</figcaption>
+            {% endif %}
+          </figure>
+        {% endunless %}
+      {% endfor %}
+    </div>
+  </section>
+
+  <section id="how-it-works">
+    <h2>How it works</h2>
+    <ol class="tut-steps">
+      <li>
+        <h3>First session</h3>
+        <p>Bring a problem set, a draft or a rough idea, and we start on it.</p>
+      </li>
+      <li>
+        <h3>Plan</h3>
+        <p>We agree on the goal and how often to meet.</p>
+      </li>
+      <li>
+        <h3>Regular sessions</h3>
+        <p>We work live and I share my written notes. You get a short summary after each session.</p>
+      </li>
+    </ol>
+  </section>
+
+  <section id="competitions">
+    <h2>Competitions</h2>
+    <p class="tut-intro">National competitions for US high school students. Rules and dates change each year, so check the official page.</p>
+    <ul class="tut-comps">
+      {% for c in t.competitions %}
+        <li>
+          <span class="tut-tag">{{ c.for }}</span>
+          <h3>
+            <a href="{{ c.url }}">{{ c.name }}</a>
+          </h3>
+          <p>{{ c.text }}</p>
+        </li>
+      {% endfor %}
+    </ul>
+  </section>
+
+  <section id="teaching">
+    <h2>Background</h2>
+    <ul class="tut-background">
+      <li>Ph.D. in Mechanical Engineering, University of Pennsylvania</li>
+      <li>
+        Research published in Nature Communications and Nature Materials.
+        <a href="{{ '/cv/' | relative_url }}">Full CV</a>
+      </li>
+      <li>Extensive one-on-one tutoring and mentoring experience, including on platforms such as Superprof and Curious Cardinals</li>
+      <li>Mechanical engineering instructor at an online university, part-time for two years</li>
+      <li>
+        Outstanding Teaching Assistant Award, Penn, for Introduction to Mechanics.
+        <a href="https://blog.me.upenn.edu/vivek-sharma-awarded-fall-2023-outstanding-ta/">Announcement</a>,
+        <a href="{{ '/assets/pdf/TA_award_letter.pdf' | relative_url }}">award letter</a>
+      </li>
+      <li>
+        Teaching certificate from Penn’s Center for Excellence in Teaching, Learning and Innovation.
+        <a href="{{ '/assets/pdf/CTL_Cert.pdf' | relative_url }}">Certificate letter</a>
+      </li>
+      <li>Teaching assistant at Penn for mechanics and applied mathematics</li>
+      <li>Helped high school teachers design STEM lessons, through Penn’s Center for Engineering MechanoBiology</li>
+      <li>Now working in life sciences consulting</li>
+    </ul>
+  </section>
+
+  <section id="faq">
+    <h2>Questions</h2>
+    <div class="tut-accordion">
+      {% for f in t.faq %}
+        <details>
+          <summary>{{ f.q }}</summary>
+          <p>{{ f.a }}</p>
+        </details>
+      {% endfor %}
+    </div>
+  </section>
+
+  <section class="tut-closing">
+    <h2>Get in touch</h2>
+    <p>Pick a time, or email me a few lines about the student and what they are working on.</p>
+    <div class="tut-actions">
+      <a class="tut-btn" href="{{ t.contact.booking_url }}">{{ t.contact.booking_label }}</a>
+      <a class="tut-btn tut-btn-quiet" href="{{ mailto }}">Email me</a>
+    </div>
+  </section>
+</div>

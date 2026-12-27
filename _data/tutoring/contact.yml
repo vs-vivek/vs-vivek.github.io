@@ -1,0 +1,5 @@
+# Booking button, used at the top and bottom of the tutoring page.
+# This Google Calendar page takes 60-minute sessions and lists payment details.
+# The email address comes from _data/socials.yml.
+booking_url: https://calendar.app.google/YCfz6XXfJUt2fa9Y7
+booking_label: Book a session
