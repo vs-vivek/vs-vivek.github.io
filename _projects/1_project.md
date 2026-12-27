@@ -23,6 +23,12 @@ Cell migration is pivotal in cancer metastasis, where cells navigate the extrace
 
 </div>
 
+[Read the paper in Nature Communications](https://www.nature.com/articles/s41467-025-67709-1)
+
+[Free full text on PubMed Central](https://pmc.ncbi.nlm.nih.gov/articles/PMC12848116/)
+
+[Code on GitHub](https://github.com/vs-vivek/Glassy_adhesion_dynamics)
+
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">
         {% include figure.liquid loading="eager" path="assets/img/glassy_model.png" title="Glassy Motor Clutch Model" class="img-fluid rounded z-depth-1" %}

@@ -35,8 +35,8 @@ I have extensive experience tutoring and mentoring students, including on platfo
 
 I build physics-based and machine-learning models of biological systems.
 
-- **Cancer cell migration:** why cells move differently on materials that relax over time. Published in [Nature Communications](https://doi.org/10.1038/s41467-025-67709-1).
-- **Nuclear mechanics:** how a cell's attachments set how long its nucleus responds to force. Published in [Nature Materials](https://doi.org/10.1038/s41563-026-02590-x).
+- **Cancer cell migration:** why cells move differently on materials that relax over time. Published in [Nature Communications](https://www.nature.com/articles/s41467-025-67709-1) ([free full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC12848116/)).
+- **Nuclear mechanics:** how a cell's attachments set how long its nucleus responds to force. Published in [Nature Materials](https://www.nature.com/articles/s41563-026-02590-x) ([free full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC13322966/)).
 - **Tumor mechanics:** how swelling cells build up pressure inside tumors.
 - **Immune cells:** how T cells use force to recognize their targets.
 - **Genome regulation:** generative AI models that connect DNA folding, accessibility and gene expression.

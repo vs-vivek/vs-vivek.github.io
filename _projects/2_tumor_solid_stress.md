@@ -20,6 +20,6 @@ Solid stress is a major determinant of tumor growth, invasion, and therapeutic r
 
 We show that solid stress arises predominantly from osmotic cell swelling driven by metabolic deprivation, generating isotropic compression in the hypoxic core balanced by peripheral tangential tension and pronounced nuclear deformation. Predictions are validated in triple-negative breast cancer spheroids and patient-derived ductal carcinoma in situ lesions using an AI-based cell-segmentation pipeline.
 
-[Read the preprint on bioRxiv](https://doi.org/10.64898/2026.02.05.704098)
+[Read the preprint on bioRxiv](https://www.biorxiv.org/content/10.64898/2026.02.05.704098v1)
 
 [Segmentation pipeline on GitHub](https://github.com/vs-vivek/Tumor_Spheroid_Analysis)

@@ -21,4 +21,6 @@ This study shows that fibrillar adhesions, long-lived attachments between a cell
 
 I am a co-author on this work.
 
-[Read the paper in Nature Materials](https://doi.org/10.1038/s41563-026-02590-x)
+[Read the paper in Nature Materials](https://www.nature.com/articles/s41563-026-02590-x)
+
+[Free full text on PubMed Central](https://pmc.ncbi.nlm.nih.gov/articles/PMC13322966/)
